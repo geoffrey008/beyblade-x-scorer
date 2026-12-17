@@ -2,6 +2,8 @@
 
 A pocket-sized, calculator-style 2-player electronic scoreboard (`0–9` configurable score cap, default `0–4`) powered directly by a single `CR2032` coin cell (`< 2µA` sleep current).
 
+> **Sponsored by [JLCPCB](https://jlcpcb.com/):** Special thanks to **JLCPCB** for sponsoring the custom PCB manufacturing for this project!
+
 ## Features
 * **Centered Symmetrical Display:** `0:0` layout on a 4-digit `8.8:8.8` reflective LCD (`P1` colon ON, unused digits blank).
 * **Simple 2-Button Control:**
@@ -83,10 +85,16 @@ pio run
 powershell -ExecutionPolicy Bypass -File .\flasher\build_flasher.ps1
 ```
 
+## 3D-Printable Enclosure & PCB Files
+* **3D Print STLs:** [`cad/beyblade_scorer.stl`](cad/beyblade_scorer.stl) (main enclosure) & [`cad/clip.stl`](cad/clip.stl) (clip)
+* **PCB Fabrication:** [`hardware/Gerber_PCB1_2026-12-16.zip`](hardware/Gerber_PCB1_2026-12-16.zip) & [`hardware/Schematic_HT16C21A.pdf`](hardware/Schematic_HT16C21A.pdf)
+
 ## Project Files
 * [`src/srcmain.cpp`](src/srcmain.cpp) — `ATtiny412` firmware (supports Stage 2 `HT16C21A` I2C and Stage 1 `HT1621B` via `#define STAGE_2`)
 * [`platformio.ini`](platformio.ini) — PlatformIO configuration (`ATtiny412`, 4MHz, `serialupdi`)
 * [`flasher/Flasher.cs`](flasher/Flasher.cs) & [`flasher/build_flasher.ps1`](flasher/build_flasher.ps1) — Standalone Windows `.exe` uploader source and build script
 * [`BeybladeX_Flasher.exe`](BeybladeX_Flasher.exe) — Standalone one-click uploader binary
+* [`cad/beyblade_scorer.stl`](cad/beyblade_scorer.stl) & [`cad/clip.stl`](cad/clip.stl) — 3D-printable enclosure STL files
 * [`cad/fusion360_enclosure.py`](cad/fusion360_enclosure.py) — Fusion 360 enclosure script
+* [`hardware/Gerber_PCB1_2026-12-16.zip`](hardware/Gerber_PCB1_2026-12-16.zip) & [`hardware/Schematic_HT16C21A.pdf`](hardware/Schematic_HT16C21A.pdf) — Stage 2 PCB Gerber and schematic PDF
 * [`GEMINI.md`](GEMINI.md) — Detailed technical spec & project reference
