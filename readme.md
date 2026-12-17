@@ -4,6 +4,8 @@ A pocket-sized, calculator-style 2-player electronic scoreboard (`0–9` configu
 
 > **Sponsored by [JLCPCB](https://jlcpcb.com/hk?from=lctak):** Special thanks to **JLCPCB** for sponsoring the custom PCB manufacturing for this project!
 
+![Beyblade X Scorer](assets/xscorer_preview.jpg)
+
 ## Features
 * **Centered Symmetrical Display:** `0:0` layout on a 4-digit `8.8:8.8` reflective LCD (`P1` colon ON, unused digits blank).
 * **Simple 2-Button Control:**
@@ -87,6 +89,9 @@ powershell -ExecutionPolicy Bypass -File .\flasher\build_flasher.ps1
 
 ## 3D-Printable Enclosure & PCB Files
 * **3D Print STLs:** [`cad/beyblade_scorer.stl`](cad/beyblade_scorer.stl) (main enclosure) & [`cad/clip.stl`](cad/clip.stl) (clip)
+* **Enclosure Hardware:**
+  * `1 × M3 × 10 mm` screw (connects the main enclosure to the mount/clip)
+  * `1 × 19.5 × 9.5 × 2.6 mm` magnet (for magnetic mounting)
 * **PCB Fabrication:** [`hardware/Gerber_PCB1_2026-12-16.zip`](hardware/Gerber_PCB1_2026-12-16.zip) & [`hardware/Schematic_HT16C21A.pdf`](hardware/Schematic_HT16C21A.pdf)
 
 ## Project Files
