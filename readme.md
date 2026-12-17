@@ -6,6 +6,8 @@ A pocket-sized, calculator-style 2-player electronic scoreboard (`0–9` configu
 
 ![Beyblade X Scorer](assets/xscorer_preview.jpg)
 
+![Mounted on Beyblade X Stadium](assets/stadium_mount.jpg)
+
 ## Features
 * **Centered Symmetrical Display:** `0:0` layout on a 4-digit `8.8:8.8` reflective LCD (`P1` colon ON, unused digits blank).
 * **Simple 2-Button Control:**
