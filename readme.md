@@ -2,7 +2,7 @@
 
 A pocket-sized, calculator-style 2-player electronic scoreboard (`0–9` configurable score cap, default `0–4`) powered directly by a single `CR2032` coin cell (`< 2µA` sleep current).
 
-> **Sponsored by [JLCPCB](https://jlcpcb.com/):** Special thanks to **JLCPCB** for sponsoring the custom PCB manufacturing for this project!
+> **Sponsored by [JLCPCB](https://jlcpcb.com/hk?from=lctak):** Special thanks to **JLCPCB** for sponsoring the custom PCB manufacturing for this project!
 
 ## Features
 * **Centered Symmetrical Display:** `0:0` layout on a 4-digit `8.8:8.8` reflective LCD (`P1` colon ON, unused digits blank).
